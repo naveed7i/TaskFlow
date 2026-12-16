@@ -9,7 +9,7 @@ function Kanban({ tasks, projects, setTasks }) {
 
   return (
     <div>
-      <h1>Kanban Board</h1>
+      <h1>Task Board</h1>
       <p>Organize and track your task progress.</p>
 
       <div className="kanban-board">

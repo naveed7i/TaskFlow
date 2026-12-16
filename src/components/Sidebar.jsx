@@ -8,7 +8,7 @@ function Sidebar() {
       <NavLink to="/" end>Dashboard</NavLink>
       <NavLink to="/projects">Projects</NavLink>
       <NavLink to="/tasks">Tasks</NavLink>
-      <NavLink to="/kanban">Kanban Board</NavLink>
+      <NavLink to="/kanban">Task Board</NavLink>
     </aside>
   );
 }
